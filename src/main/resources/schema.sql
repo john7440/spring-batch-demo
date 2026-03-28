@@ -1,6 +1,6 @@
-CREATE TABLE IF NOT EXISTS students {
+CREATE TABLE IF NOT EXISTS student (
     id BIGINT AUTO_INCREMENT PRIMARY KEY,
     name VARCHAR(100),
     email VARCHAR(150),
     note DOUBLE
-};
+    );
