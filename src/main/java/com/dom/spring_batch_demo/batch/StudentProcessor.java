@@ -17,7 +17,7 @@ public class StudentProcessor implements ItemProcessor<Student,Student> {
             return null;
         }
 
-        log.info(">>>Étudiant valide: {}", student);
+        log.info(">>> Étudiant valide: {}", student);
         return student;
     }
 }
